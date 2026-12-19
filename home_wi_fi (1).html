@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Wi-Fi ব্রডব্যান্ড নেটওয়ার্ক | প্রোপ্রাইটর: হাসান খান</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts for Bengali & English -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Hind Siliguri"', '"Inter"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            500: '#2563eb',
+                            600: '#1d4ed8',
+                            700: '#1e40af',
+                            900: '#0f172a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Hind Siliguri', 'Inter', sans-serif;
+            background-color: #f8fafc;
+        }
+        /* Custom scrollbar for category pills */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        @keyframes pulseGlow {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.5); }
+            50% { box-shadow: 0 0 0 10px rgba(34, 197, 94, 0); }
+        }
+        .whatsapp-pulse {
+            animation: pulseGlow 2s infinite;
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased selection:bg-blue-600 selection:text-white">
+
+    <!-- Top Notice & Contact Bar -->
+    <div class="bg-slate-900 text-slate-200 text-xs sm:text-sm py-2 px-4 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-2 text-center sm:text-left">
+                <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                <span>দ্রুতগতির ফাইবার অপটিক ইন্টারনেট ও সকল অরিজিনাল ISP মালামাল পাইকারি ও খুচরা বিক্রয় কেন্দ্র</span>
+            </div>
+            <div class="flex items-center gap-4 font-medium">
+                <a href="tel:01712588413" class="hover:text-cyan-400 transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-phone-volume text-emerald-400"></i>
+                    <span>হেল্পলাইন: 01712588413</span>
+                </a>
+                <span class="text-slate-600">|</span>
+                <a href="#complain-section" class="text-amber-400 hover:text-amber-300 transition flex items-center gap-1">
+                    <i class="fa-solid fa-headset"></i>
+                    <span>ওয়াইফাই কমপ্লেইন</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Sticky Navigation -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-3">
+            <!-- Brand Identity -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-br from-blue-600 via-indigo-600 to-cyan-500 flex items-center justify-center text-white shadow-lg shadow-blue-600/20 group-hover:scale-105 transition">
+                    <i class="fa-solid fa-wifi text-xl sm:text-2xl"></i>
+                </div>
+                <div>
+                    <h1 class="text-lg sm:text-2xl font-bold text-slate-900 leading-tight">
+                        <span class="text-blue-600 font-extrabold">Home Wi-Fi</span> ব্রডব্যান্ড নেটওয়ার্ক
+                    </h1>
+                    <p class="text-xs sm:text-sm font-semibold text-blue-700 flex items-center gap-1.5">
+                        <i class="fa-solid fa-user-tie text-blue-600"></i>
+                        <span>প্রোপ্রাইটর: হাসান খান</span>
+                    </p>
+                </div>
+            </a>
+
+            <!-- Quick Action Buttons -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <a href="#new-connection-section" class="px-3 sm:px-4 py-2 sm:py-2.5 rounded-xl bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-600 hover:text-white font-semibold text-xs sm:text-sm transition flex items-center gap-1.5 shadow-sm">
+                    <i class="fa-solid fa-plus-circle"></i>
+                    <span>নতুন সংযোগ</span>
+                </a>
+                <a href="#complain-section" class="px-3 sm:px-4 py-2 sm:py-2.5 rounded-xl bg-rose-50 text-rose-700 border border-rose-200 hover:bg-rose-600 hover:text-white font-semibold text-xs sm:text-sm transition flex items-center gap-1.5 shadow-sm">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                    <span>কমপ্লেইন দিন</span>
+                </a>
+                <a href="tel:01712588413" class="px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-xs sm:text-sm transition flex items-center gap-2 shadow-md shadow-blue-600/20">
+                    <i class="fa-solid fa-phone"></i>
+                    <span class="hidden sm:inline">01712588413</span>
+                    <span class="sm:hidden">কল</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner with Branch Info -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-slate-900 via-blue-950 to-slate-900 text-white py-10 sm:py-14">
+        <!-- Decorative Background Pattern -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#38bdf8 1px, transparent 1px); background-size: 24px 24px;"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <!-- Left Info -->
+                <div class="lg:col-span-7 space-y-5">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/20 border border-blue-400/30 text-cyan-300 text-xs sm:text-sm font-medium">
+                        <i class="fa-solid fa-circle-check text-emerald-400"></i>
+                        <span>১০০% অরিজিনাল পণ্য ও অফিসিয়াল ওয়ারেন্টি গ্যারান্টি</span>
+                    </div>
+                    
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight">
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-400">Home Wi-Fi</span> ব্রডব্যান্ড নেটওয়ার্ক
+                    </h2>
+                    
+                    <div class="flex flex-wrap items-center gap-3 text-base sm:text-lg text-slate-200">
+                        <span class="px-3.5 py-1 rounded-lg bg-white/10 border border-white/15 font-semibold text-amber-300">
+                            <i class="fa-solid fa-user-shield mr-1.5"></i>প্রোপ্রাইটর: হাসান খান
+                        </span>
+                        <a href="tel:01712588413" class="px-3.5 py-1 rounded-lg bg-emerald-500/20 border border-emerald-400/30 font-semibold text-emerald-300 hover:bg-emerald-500/30 transition">
+                            <i class="fa-solid fa-phone mr-1.5"></i>মোবাইল: 01712588413
+                        </a>
+                    </div>
+
+                    <p class="text-slate-300 text-sm sm:text-base max-w-2xl leading-relaxed">
+                        আমাদের কাছে পাবেন Tenda, Ruijie, TP-Link-এর সকল মডেলের রাউটার, DBC, VSOL, TP-Link, ECOM, C-Data অনু (ONU), মিনি UPS, ২ কোর ও ৪ কোর বিআরবি (BRB) ও কোম্পানি ফাইবার ক্যাবল, টিজে বক্স এবং রাউটার ও অনুর অরিজিনাল চার্জার।
+                    </p>
+
+                    <div class="flex flex-wrap gap-3 pt-2">
+                        <a href="#new-connection-section" class="px-6 py-3 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-400 hover:to-teal-500 text-white font-bold text-sm sm:text-base shadow-lg shadow-emerald-500/25 transition flex items-center gap-2">
+                            <i class="fa-solid fa-wifi"></i>
+                            <span>নতুন সংযোগ নিন</span>
+                        </a>
+                        <a href="#products-section" class="px-6 py-3 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white font-bold text-sm sm:text-base shadow-lg shadow-cyan-500/25 transition flex items-center gap-2">
+                            <i class="fa-solid fa-box-open"></i>
+                            <span>সকল মালামাল ও দাম</span>
+                        </a>
+                        <a href="#complain-section" class="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-sm sm:text-base transition flex items-center gap-2">
+                            <i class="fa-solid fa-wrench text-amber-400"></i>
+                            <span>কমপ্লেইন বক্স</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Branch Card (Only Mulgram Bazar, Kasba, Brahmanbaria) -->
+                <div class="lg:col-span-5 space-y-4">
+                    <div class="p-6 rounded-2xl bg-white/10 backdrop-blur-md border border-white/20 hover:border-cyan-400/60 transition shadow-xl">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-cyan-500/20 text-cyan-300 flex items-center justify-center shrink-0 mt-0.5 border border-cyan-400/30">
+                                <i class="fa-solid fa-location-dot text-xl"></i>
+                            </div>
+                            <div>
+                                <span class="inline-block px-2.5 py-0.5 rounded-md bg-cyan-500/20 text-xs font-bold uppercase tracking-wider text-cyan-300">একমাত্র অফিস ও শাখা</span>
+                                <h3 class="text-xl font-bold text-white mt-1.5">মূলগ্রাম বাজার, কসবা, ব্রাহ্মণবাড়িয়া</h3>
+                                <p class="text-xs sm:text-sm text-slate-300 mt-1.5 leading-relaxed">
+                                    কভারেজ গ্রামসমূহ: <strong class="text-cyan-300">মূলগ্রাম, ডাবিরগর, বাউরখন্ড</strong> ও পার্শ্ববর্তী এলাকা। সকল প্রকার ফাইবার ব্রডব্যান্ড নতুন সংযোগ ও অরিজিনাল ISP মালামাল বিক্রয় কেন্দ্র।
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+    <!-- NEW WI-FI CONNECTION SECTION (With Coverage Villages, Speed Packages: 20/30/50/70/100 Mbps & Budget Options: 3000-7000) -->
+    <section id="new-connection-section" class="bg-gradient-to-b from-blue-50/80 via-white to-slate-50 py-12 sm:py-16 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-8 sm:mb-10">
+                <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-emerald-100 text-emerald-800 font-bold text-xs sm:text-sm">
+                    <i class="fa-solid fa-bolt"></i>
+                    <span>দ্রুতগতির ফাইবার অপটিক সংযোগ</span>
+                </span>
+                <h2 class="text-2xl sm:text-4xl font-bold text-slate-900 mt-2">নতুন <span class="text-blue-600">Home Wi-Fi</span> সংযোগ নিন</h2>
+                <p class="text-slate-600 text-sm sm:text-base mt-2">
+                    আপনার গ্রাম, পছন্দের ইন্টারনেট স্পিড (Mbps) ও সংযোগ বাজেট সিলেক্ট করে নিচের ফর্মটি পূরণ করুন।
+                </p>
+            </div>
+
+            <!-- Coverage Villages Highlight & Quick Select -->
+            <div class="mb-8 p-5 sm:p-6 rounded-3xl bg-gradient-to-r from-slate-900 via-blue-950 to-slate-900 text-white shadow-lg border border-blue-800/60">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-4">
+                    <div>
+                        <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-cyan-300">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                            <span>আমাদের ফাইবার নেটওয়ার্ক কভারেজ এলাকা</span>
+                        </span>
+                        <h3 class="text-lg sm:text-2xl font-bold text-white mt-0.5">নতুন সংযোগ যে সকল গ্রামে পাওয়া যাবে:</h3>
+                    </div>
+                    <span class="text-xs sm:text-sm text-emerald-300 bg-emerald-500/15 border border-emerald-400/30 px-3.5 py-1.5 rounded-full font-semibold self-start md:self-center">
+                        <i class="fa-solid fa-circle-check mr-1"></i>২৪ ঘণ্টার মধ্যে দ্রুত সংযোগ সুবিধা
+                    </span>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4" id="villageCardsGrid">
+                    <button type="button" onclick="selectVillage('মূলগ্রাম', this)" class="village-card active-village text-left p-4 rounded-2xl bg-cyan-500/20 border-2 border-cyan-400 transition flex items-center justify-between gap-3">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-cyan-400/20 text-cyan-300 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-location-dot text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-bold text-white">মূলগ্রাম</h4>
+                                <p class="text-xs text-cyan-200">মূলগ্রাম বাজার ও সম্পূর্ণ গ্রাম এলাকা</p>
+                            </div>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-lg bg-emerald-500 text-slate-950 text-[11px] font-extrabold shrink-0">সংযোগ চালু</span>
+                    </button>
+
+                    <button type="button" onclick="selectVillage('ডাবিরগর', this)" class="village-card text-left p-4 rounded-2xl bg-white/10 hover:bg-white/15 border-2 border-white/20 transition flex items-center justify-between gap-3">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-blue-400/20 text-blue-300 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-location-dot text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-bold text-white">ডাবিরগর</h4>
+                                <p class="text-xs text-slate-300">ডাবিরগর সম্পূর্ণ গ্রাম ও আশপাশ</p>
+                            </div>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-lg bg-emerald-500/90 text-slate-950 text-[11px] font-extrabold shrink-0">সংযোগ চালু</span>
+                    </button>
+
+                    <button type="button" onclick="selectVillage('বাউরখন্ড', this)" class="village-card text-left p-4 rounded-2xl bg-white/10 hover:bg-white/15 border-2 border-white/20 transition flex items-center justify-between gap-3">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-indigo-400/20 text-indigo-300 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-location-dot text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-bold text-white">বাউরখন্ড</h4>
+                                <p class="text-xs text-slate-300">বাউরখন্ড সম্পূর্ণ গ্রাম ও পার্শ্ববর্তী এলাকা</p>
+                            </div>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-lg bg-emerald-500/90 text-slate-950 text-[11px] font-extrabold shrink-0">সংযোগ চালু</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Step 1: Interactive Mbps Speed Package Cards -->
+            <div class="mb-8">
+                <h3 class="text-base sm:text-lg font-bold text-slate-800 mb-3 flex items-center gap-2">
+                    <i class="fa-solid fa-gauge-high text-emerald-600"></i>
+                    <span>১. আপনি কত Mbps প্যাকেজ নিবেন তা পছন্দ করুন:</span>
+                </h3>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4" id="speedCardsGrid">
+                    <button type="button" onclick="selectSpeed('20 Mbps', this)" class="speed-card text-left p-4 rounded-2xl bg-white border-2 border-slate-200 hover:border-emerald-500 transition shadow-sm flex flex-col justify-between">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase px-2 py-0.5 rounded bg-slate-100 text-slate-600">হোম স্টার্টার</span>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-emerald-600 mt-2">20 <span class="text-base font-bold">Mbps</span></div>
+                        </div>
+                        <p class="text-xs text-slate-500 mt-2 leading-snug">ব্রাউজিং, ফেসবুক ও ফুল HD ইউটিউবের জন্য সেরা</p>
+                    </button>
+
+                    <button type="button" onclick="selectSpeed('30 Mbps', this)" class="speed-card active-speed text-left p-4 rounded-2xl bg-emerald-50/70 border-2 border-emerald-600 ring-2 ring-emerald-600/20 transition shadow-md flex flex-col justify-between relative">
+                        <span class="absolute -top-2.5 right-3 px-2 py-0.5 rounded-full bg-blue-600 text-white text-[10px] font-bold">জনপ্রিয়</span>
+                        <div>
+                            <span class="text-[11px] font-bold uppercase px-2 py-0.5 rounded bg-emerald-600 text-white">ফ্যামিলি প্যাক</span>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-emerald-700 mt-2">30 <span class="text-base font-bold">Mbps</span></div>
+                        </div>
+                        <p class="text-xs text-slate-600 mt-2 leading-snug">একাধিক মোবাইল, স্মার্ট টিভি ও বাফারলেস স্ট্রিমিং</p>
+                    </button>
+
+                    <button type="button" onclick="selectSpeed('50 Mbps', this)" class="speed-card text-left p-4 rounded-2xl bg-white border-2 border-slate-200 hover:border-emerald-500 transition shadow-sm flex flex-col justify-between">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase px-2 py-0.5 rounded bg-cyan-50 text-cyan-700">সুপার ফাস্ট</span>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-emerald-600 mt-2">50 <span class="text-base font-bold">Mbps</span></div>
+                        </div>
+                        <p class="text-xs text-slate-500 mt-2 leading-snug">অনলাইন গেমিং, 4K ভিডিও ও ফ্রিল্যান্সিং কাজের জন্য</p>
+                    </button>
+
+                    <button type="button" onclick="selectSpeed('70 Mbps', this)" class="speed-card text-left p-4 rounded-2xl bg-white border-2 border-slate-200 hover:border-emerald-500 transition shadow-sm flex flex-col justify-between">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase px-2 py-0.5 rounded bg-indigo-50 text-indigo-700">হাই-স্পিড প্রো</span>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-emerald-600 mt-2">70 <span class="text-base font-bold">Mbps</span></div>
+                        </div>
+                        <p class="text-xs text-slate-500 mt-2 leading-snug">বড় পরিবার, অফিস ও হেভি ডাউনলোডের জন্য উপযুক্ত</p>
+                    </button>
+
+                    <button type="button" onclick="selectSpeed('100 Mbps', this)" class="speed-card text-left p-4 rounded-2xl bg-white border-2 border-slate-200 hover:border-emerald-500 transition shadow-sm flex flex-col justify-between col-span-2 sm:col-span-1">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase px-2 py-0.5 rounded bg-amber-50 text-amber-800">আল্ট্রা স্পিড</span>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-emerald-600 mt-2">100 <span class="text-base font-bold">Mbps</span></div>
+                        </div>
+                        <p class="text-xs text-slate-500 mt-2 leading-snug">সর্বোচ্চ গতির ডেডিকেটেড ফাইবার অপটিক ইন্টারনেট</p>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Step 2: Interactive Budget Cards Grid -->
+            <div class="mb-8">
+                <h3 class="text-base sm:text-lg font-bold text-slate-800 mb-3 flex items-center gap-2">
+                    <i class="fa-solid fa-tags text-blue-600"></i>
+                    <span>২. আপনার সংযোগ সেটআপ বাজেট পছন্দ করুন (যেকোনো একটিতে ক্লিক করুন):</span>
+                </h3>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4" id="budgetCardsGrid">
+                    <button type="button" onclick="selectBudget('৩,০০০ টাকা', this)" class="budget-card text-left p-4 rounded-2xl bg-white border-2 border-slate-200 hover:border-blue-500 transition shadow-sm flex flex-col justify-between">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase px-2 py-0.5 rounded bg-slate-100 text-slate-600">বেসিক সেটআপ</span>
+                            <div class="text-xl sm:text-2xl font-extrabold text-blue-700 mt-2">৳ ৩,০০০</div>
+                        </div>
+                        <p class="text-xs text-slate-500 mt-2 leading-snug">অনু + সিঙ্গেল ব্যান্ড রাউটার + ক্যাবল ও ফিটিং</p>
+                    </button>
+
+                    <button type="button" onclick="selectBudget('৩,৫০০ টাকা', this)" class="budget-card text-left p-4 rounded-2xl bg-white border-2 border-slate-200 hover:border-blue-500 transition shadow-sm flex flex-col justify-between">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase px-2 py-0.5 rounded bg-blue-50 text-blue-700">স্ট্যান্ডার্ড</span>
+                            <div class="text-xl sm:text-2xl font-extrabold text-blue-700 mt-2">৳ ৩,৫০০</div>
+                        </div>
+                        <p class="text-xs text-slate-500 mt-2 leading-snug">গিগাবিট অনু + ৪ অ্যান্টেনা রাউটার + ক্যাবল</p>
+                    </button>
+
+                    <button type="button" onclick="selectBudget('৪,০০০ টাকা', this)" class="budget-card active-budget text-left p-4 rounded-2xl bg-blue-50/70 border-2 border-blue-600 ring-2 ring-blue-600/20 transition shadow-md flex flex-col justify-between relative">
+                        <span class="absolute -top-2.5 right-3 px-2 py-0.5 rounded-full bg-emerald-600 text-white text-[10px] font-bold">জনপ্রিয়</span>
+                        <div>
+                            <span class="text-[11px] font-bold uppercase px-2 py-0.5 rounded bg-blue-600 text-white">স্মার্ট প্যাকেজ</span>
+                            <div class="text-xl sm:text-2xl font-extrabold text-blue-700 mt-2">৳ ৪,০০০</div>
+                        </div>
+                        <p class="text-xs text-slate-600 mt-2 leading-snug">অরিজিনাল অনু + ডুয়াল ব্যান্ড রাউটার + ক্যাবল</p>
+                    </button>
+
+                    <button type="button" onclick="selectBudget('৫,০০০ টাকা', this)" class="budget-card text-left p-4 rounded-2xl bg-white border-2 border-slate-200 hover:border-blue-500 transition shadow-sm flex flex-col justify-between">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase px-2 py-0.5 rounded bg-indigo-50 text-indigo-700">পাওয়ার প্যাকেজ</span>
+                            <div class="text-xl sm:text-2xl font-extrabold text-blue-700 mt-2">৳ ৫,০০০</div>
+                        </div>
+                        <p class="text-xs text-slate-500 mt-2 leading-snug">গিগাবিট ডুয়াল ব্যান্ড রাউটার + অনু + এক্সেসরিজ</p>
+                    </button>
+
+                    <button type="button" onclick="selectBudget('৬,০০০ টাকা', this)" class="budget-card text-left p-4 rounded-2xl bg-white border-2 border-slate-200 hover:border-blue-500 transition shadow-sm flex flex-col justify-between">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase px-2 py-0.5 rounded bg-purple-50 text-purple-700">প্রো ব্যাকআপ</span>
+                            <div class="text-xl sm:text-2xl font-extrabold text-blue-700 mt-2">৳ ৬,০০০</div>
+                        </div>
+                        <p class="text-xs text-slate-500 mt-2 leading-snug">ডুয়াল ব্যান্ড রাউটার + অনু + মিনি UPS সহ</p>
+                    </button>
+
+                    <button type="button" onclick="selectBudget('৭,০০০ টাকা', this)" class="budget-card text-left p-4 rounded-2xl bg-white border-2 border-slate-200 hover:border-blue-500 transition shadow-sm flex flex-col justify-between">
+                        <div>
+                            <span class="text-[11px] font-bold uppercase px-2 py-0.5 rounded bg-amber-50 text-amber-800">আল্ট্রা Wi-Fi 6</span>
+                            <div class="text-xl sm:text-2xl font-extrabold text-blue-700 mt-2">৳ ৭,০০০</div>
+                        </div>
+                        <p class="text-xs text-slate-500 mt-2 leading-snug">Wi-Fi 6 রাউটার + গিগাবিট অনু + মিনি UPS</p>
+                    </button>
+                </div>
+            </div>
+
+            <!-- New Connection Application Form -->
+            <div class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden">
+                <div class="grid grid-cols-1 lg:grid-cols-12">
+                    <!-- Left Guide Info -->
+                    <div class="lg:col-span-4 bg-gradient-to-br from-blue-900 via-slate-900 to-blue-950 text-white p-6 sm:p-8 flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-xs font-bold mb-3">
+                                নতুন সংযোগ আবেদন ফর্ম
+                            </span>
+                            <h3 class="text-xl sm:text-2xl font-bold leading-snug">
+                                ঘরে বসেই নতুন ওয়াইফাই লাইনের অর্ডার দিন
+                            </h3>
+                            <p class="text-slate-300 text-sm mt-3 leading-relaxed">
+                                ফর্মটি পূরণ করে পাঠালেই আমাদের টেকনিশিয়ান টিম আপনার ঠিকানায় যোগাযোগ করে দ্রুত ফাইবার সংযোগ স্থাপন করে দেবে।
+                            </p>
+
+                            <ul class="mt-5 space-y-2.5 text-xs sm:text-sm text-slate-200">
+                                <li class="flex items-center gap-2">
+                                    <i class="fa-solid fa-circle-check text-emerald-400"></i>
+                                    <span>কভারেজ গ্রাম: মূলগ্রাম, ডাবিরগর, বাউরখন্ড</span>
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <i class="fa-solid fa-circle-check text-emerald-400"></i>
+                                    <span>অফিস: মূলগ্রাম বাজার, কসবা, ব্রাহ্মণবাড়িয়া</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="mt-6 pt-5 border-t border-white/15">
+                            <p class="text-xs text-slate-400 mb-2">সরাসরি কথা বলতে কল করুন:</p>
+                            <a href="tel:01712588413" class="w-full py-2.5 px-4 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold text-sm flex items-center justify-center gap-2 transition">
+                                <i class="fa-solid fa-phone text-emerald-400"></i>
+                                <span>01712588413 (হাসান খান)</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Form Inputs -->
+                    <div class="lg:col-span-8 p-6 sm:p-8">
+                        <form id="newConnectionForm" class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-sm font-semibold text-slate-700 mb-1">গ্রাহকের নাম <span class="text-rose-500">*</span></label>
+                                    <input type="text" id="newCustName" required placeholder="আপনার পূর্ণ নাম লিখুন" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 outline-none text-sm">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-semibold text-slate-700 mb-1">মোবাইল নাম্বার <span class="text-rose-500">*</span></label>
+                                    <input type="tel" id="newCustPhone" required placeholder="যেমন: 017XXXXXXXX" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 outline-none text-sm">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-sm font-semibold text-slate-700 mb-1">কত Mbps প্যাকেজ নিবেন <span class="text-rose-500">*</span></label>
+                                    <select id="newCustSpeed" onchange="syncSpeedCardFromSelect(this.value)" class="w-full px-3.5 py-2.5 rounded-xl border-2 border-emerald-500 bg-emerald-50/40 focus:border-emerald-600 focus:ring-2 focus:ring-emerald-600/20 outline-none text-sm font-bold text-emerald-900">
+                                        <option value="20 Mbps">20 Mbps (হোম স্টার্টার)</option>
+                                        <option value="30 Mbps" selected>30 Mbps (ফ্যামিলি প্যাক - জনপ্রিয়)</option>
+                                        <option value="50 Mbps">50 Mbps (সুপার ফাস্ট গেমিং ও স্ট্রিমিং)</option>
+                                        <option value="70 Mbps">70 Mbps (হাই-স্পিড প্রো)</option>
+                                        <option value="100 Mbps">100 Mbps (আল্ট্রা ডেডিকেটেড স্পিড)</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-semibold text-slate-700 mb-1">সংযোগের বাজেট নির্বাচন করুন <span class="text-rose-500">*</span></label>
+                                    <select id="newCustBudget" onchange="syncBudgetCardFromSelect(this.value)" class="w-full px-3.5 py-2.5 rounded-xl border-2 border-blue-500 bg-blue-50/40 focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 outline-none text-sm font-bold text-blue-900">
+                                        <option value="৩,০০০ টাকা">৩,০০০ টাকা (বেসিক সেটআপ)</option>
+                                        <option value="৩,৫০০ টাকা">৩,৫০০ টাকা (স্ট্যান্ডার্ড সেটআপ)</option>
+                                        <option value="৪,০০০ টাকা" selected>৪,০০০ টাকা (স্মার্ট ডুয়াল ব্যান্ড)</option>
+                                        <option value="৫,০০০ টাকা">৫,০০০ টাকা (পাওয়ার গিগাবিট সেটআপ)</option>
+                                        <option value="৬,০০০ টাকা">৬,০০০ টাকা (প্রো সেটআপ + মিনি UPS)</option>
+                                        <option value="৭,০০০ টাকা">৭,০০০ টাকা (আল্ট্রা Wi-Fi 6 + মিনি UPS)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-sm font-semibold text-slate-700 mb-1">আপনার গ্রাম নির্বাচন করুন <span class="text-rose-500">*</span></label>
+                                    <select id="newCustVillage" onchange="syncVillageCardFromSelect(this.value)" class="w-full px-3.5 py-2.5 rounded-xl border-2 border-cyan-500 bg-cyan-50/40 focus:border-cyan-600 focus:ring-2 focus:ring-cyan-600/20 outline-none text-sm font-bold text-slate-900">
+                                        <option value="মূলগ্রাম" selected>মূলগ্রাম (কসবা, ব্রাহ্মণবাড়িয়া)</option>
+                                        <option value="ডাবিরগর">ডাবিরগর (কসবা, ব্রাহ্মণবাড়িয়া)</option>
+                                        <option value="বাউরখন্ড">বাউরখন্ড (কসবা, ব্রাহ্মণবাড়িয়া)</option>
+                                        <option value="অন্যান্য পার্শ্ববর্তী গ্রাম (মূলগ্রাম বাজার এলাকা)">অন্যান্য পার্শ্ববর্তী গ্রাম (মূলগ্রাম বাজার এলাকা)</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-semibold text-slate-700 mb-1">বাড়ির ঠিকানা / পাড়া / রোড <span class="text-rose-500">*</span></label>
+                                    <input type="text" id="newCustAddress" required placeholder="যেমন: উত্তর পাড়া / বাজার সংলগ্ন / বাড়ির নাম" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 outline-none text-sm">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-semibold text-slate-700 mb-1">অতিরিক্ত তথ্য বা পছন্দের রাউটার মডেল (ঐচ্ছিক)</label>
+                                <input type="text" id="newCustNote" placeholder="যেমন: কোন ব্র্যান্ডের রাউটার নিতে চান বা বাসার লোকেশন চিহ্ন..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 outline-none text-sm">
+                            </div>
+
+                            <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                                <button type="submit" class="flex-1 py-3.5 px-6 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white font-bold text-sm sm:text-base transition flex items-center justify-center gap-2 shadow-lg shadow-emerald-600/20">
+                                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                                    <span>নতুন সংযোগের আবেদন পাঠান (01712588413)</span>
+                                </button>
+                                <a href="tel:01712588413" class="py-3.5 px-5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm transition flex items-center justify-center gap-2">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <span>সরাসরি কল</span>
+                                </a>
+                            </div>
+                        </form>
+
+                        <!-- New Connection Feedback Toast -->
+                        <div id="newConnStatus" class="hidden mt-4 p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check text-emerald-600"></i>
+                            <span>আপনার নতুন সংযোগের আবেদন তৈরি হয়েছে! সরাসরি 01712588413 নাম্বারে হোয়াটসঅ্যাপ ওপেন হচ্ছে...</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Product Catalog Section -->
+    <main id="products-section" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+        
+        <!-- Section Title & Search -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+            <div>
+                <span class="text-blue-600 font-bold text-sm uppercase tracking-wider">অফিসিয়াল প্রাইস লিস্ট ও ক্যাটালগ</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">সকল ISP মালামাল, মডেল ও অফিসিয়াল দাম</h2>
+                <p class="text-slate-600 text-sm mt-1">যেকোনো পণ্যের ছবির ওপর বা <span class="font-semibold text-blue-600">"পিক শো (বড় ছবি)"</span> বাটনে ক্লিক করে বিস্তারিত দেখুন</p>
+            </div>
+
+            <!-- Search Input -->
+            <div class="relative w-full md:w-80">
+                <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400"></i>
+                <input type="text" id="searchInput" placeholder="মডেল বা নাম লিখুন (যেমন: Tenda F3, VSOL, UPS)..." class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white border border-slate-300 focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 outline-none text-sm transition shadow-sm">
+            </div>
+        </div>
+
+        <!-- Main Category Filter Tabs -->
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-3 mb-4" id="mainCategoryTabs">
+            <button data-cat="all" class="cat-btn active px-4 py-2.5 rounded-xl font-semibold text-sm whitespace-nowrap transition bg-blue-600 text-white shadow-md shadow-blue-600/20">
+                সকল মালামাল (<span id="totalCount">0</span>)
+            </button>
+            <button data-cat="router" class="cat-btn px-4 py-2.5 rounded-xl font-semibold text-sm whitespace-nowrap transition bg-white text-slate-700 border border-slate-200 hover:border-blue-400">
+                <i class="fa-solid fa-wifi mr-1.5 text-blue-600"></i>সকল রাউটার
+            </button>
+            <button data-cat="onu" class="cat-btn px-4 py-2.5 rounded-xl font-semibold text-sm whitespace-nowrap transition bg-white text-slate-700 border border-slate-200 hover:border-blue-400">
+                <i class="fa-solid fa-server mr-1.5 text-cyan-600"></i>সকল অনু (ONU)
+            </button>
+            <button data-cat="ups" class="cat-btn px-4 py-2.5 rounded-xl font-semibold text-sm whitespace-nowrap transition bg-white text-slate-700 border border-slate-200 hover:border-blue-400">
+                <i class="fa-solid fa-battery-full mr-1.5 text-emerald-600"></i>মিনি UPS
+            </button>
+            <button data-cat="charger" class="cat-btn px-4 py-2.5 rounded-xl font-semibold text-sm whitespace-nowrap transition bg-white text-slate-700 border border-slate-200 hover:border-blue-400">
+                <i class="fa-solid fa-plug mr-1.5 text-amber-600"></i>রাউটার ও অনু চার্জার
+            </button>
+            <button data-cat="cable" class="cat-btn px-4 py-2.5 rounded-xl font-semibold text-sm whitespace-nowrap transition bg-white text-slate-700 border border-slate-200 hover:border-blue-400">
+                <i class="fa-solid fa-network-wired mr-1.5 text-indigo-600"></i>ফাইবার ক্যাবল (BRB ও কোম্পানি)
+            </button>
+            <button data-cat="tjbox" class="cat-btn px-4 py-2.5 rounded-xl font-semibold text-sm whitespace-nowrap transition bg-white text-slate-700 border border-slate-200 hover:border-blue-400">
+                <i class="fa-solid fa-box mr-1.5 text-rose-600"></i>টিজে বক্স ও এক্সেসরিজ
+            </button>
+        </div>
+
+        <!-- Brand Sub-Filter Pills -->
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-4 mb-6 border-b border-slate-200" id="brandFilterPills">
+            <span class="text-xs font-bold text-slate-500 uppercase mr-1 shrink-0">ব্র্যান্ড ফিল্টার:</span>
+            <button data-brand="all" class="brand-btn active px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-white transition">সব ব্র্যান্ড</button>
+            <button data-brand="Tenda" class="brand-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-orange-50 text-orange-700 border border-orange-200 hover:bg-orange-100 transition">টেনডা (Tenda)</button>
+            <button data-brand="Ruijie" class="brand-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-50 text-blue-700 border border-blue-200 hover:bg-blue-100 transition">রুইজি (Ruijie)</button>
+            <button data-brand="TP-Link" class="brand-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-teal-50 text-teal-700 border border-teal-200 hover:bg-teal-100 transition">টিপি-লিংক (TP-Link)</button>
+            <button data-brand="DBC" class="brand-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-50 text-indigo-700 border border-indigo-200 hover:bg-indigo-100 transition">ডিবিডি / DBC অনু</button>
+            <button data-brand="VSOL" class="brand-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-cyan-50 text-cyan-700 border border-cyan-200 hover:bg-cyan-100 transition">ভিসল (VSOL) অনু</button>
+            <button data-brand="ECOM" class="brand-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-purple-50 text-purple-700 border border-purple-200 hover:bg-purple-100 transition">ইকম (ECOM) অনু</button>
+            <button data-brand="C-Data" class="brand-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-sky-50 text-sky-700 border border-sky-200 hover:bg-sky-100 transition">সিডাটা (C-Data) অনু</button>
+            <button data-brand="BRB" class="brand-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-rose-50 text-rose-700 border border-rose-200 hover:bg-rose-100 transition">বিআরবি (BRB) তার</button>
+        </div>
+
+        <!-- Product Grid -->
+        <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+            <!-- Products injected dynamically via JS -->
+        </div>
+
+        <!-- Empty State -->
+        <div id="emptyState" class="hidden text-center py-16 bg-white rounded-2xl border border-slate-200">
+            <i class="fa-solid fa-box-open text-4xl text-slate-300 mb-3"></i>
+            <h3 class="text-lg font-bold text-slate-700">কোনো পণ্য খুঁজে পাওয়া যায়নি</h3>
+            <p class="text-sm text-slate-500 mt-1">অন্য কোনো মডেল বা ক্যাটাগরি দিয়ে আবার চেষ্টা করুন</p>
+            <button onclick="resetFilters()" class="mt-4 px-5 py-2 rounded-xl bg-blue-600 text-white text-sm font-semibold hover:bg-blue-700 transition">
+                সব পণ্য দেখুন
+            </button>
+        </div>
+    </main>
+
+    <!-- Customer Wi-Fi Complain Section -->
+    <section id="complain-section" class="bg-gradient-to-b from-slate-100 to-blue-50/70 py-12 sm:py-16 border-t border-slate-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden">
+                <div class="grid grid-cols-1 lg:grid-cols-12">
+                    <!-- Left Support Info Panel -->
+                    <div class="lg:col-span-5 bg-gradient-to-br from-slate-900 via-blue-900 to-slate-900 text-white p-7 sm:p-8 flex flex-col justify-between">
+                        <div>
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-rose-500/20 border border-rose-400/30 text-rose-300 text-xs font-semibold mb-4">
+                                <i class="fa-solid fa-headset"></i>
+                                <span>২৪/৭ কাস্টমার সাপোর্ট সেন্টার</span>
+                            </div>
+                            <h2 class="text-2xl sm:text-3xl font-bold leading-snug">
+                                কাস্টমার ওয়াইফাই কমপ্লেইন বক্স
+                            </h2>
+                            <p class="text-slate-300 text-sm mt-3 leading-relaxed">
+                                আপনার ইন্টারনেট সংযোগে কোনো সমস্যা হলে (লাল বাতি জ্বললে, নেট স্লো হলে বা লাইন বিচ্ছিন্ন হলে) পাশের ফর্মটি পূরণ করে সরাসরি পাঠিয়ে দিন। আপনার অভিযোগটি সরাসরি প্রোপ্রাইটর <strong>হাসান খান</strong>-এর নাম্বারে পৌঁছে যাবে।
+                            </p>
+
+                            <div class="mt-6 space-y-3 text-sm">
+                                <div class="p-3.5 rounded-xl bg-white/10 border border-white/10 flex items-center gap-3">
+                                    <i class="fa-solid fa-phone-volume text-emerald-400 text-lg"></i>
+                                    <div>
+                                        <p class="text-xs text-slate-300">সরাসরি কমপ্লেইন হটলাইন</p>
+                                        <a href="tel:01712588413" class="font-bold text-base text-white hover:text-cyan-300">01712588413</a>
+                                    </div>
+                                </div>
+                                <div class="p-3.5 rounded-xl bg-white/10 border border-white/10 flex items-center gap-3">
+                                    <i class="fa-solid fa-location-dot text-cyan-400 text-lg"></i>
+                                    <div>
+                                        <p class="text-xs text-slate-300">অফিস ও সার্ভিস এরিয়া</p>
+                                        <p class="font-semibold text-white">মূলগ্রাম বাজার, কসবা, ব্রাহ্মণবাড়িয়া</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-8 pt-5 border-t border-white/15">
+                            <p class="text-xs text-slate-400 mb-2">জরুরি প্রয়োজনে সরাসরি কল করুন:</p>
+                            <a href="tel:01712588413" class="w-full py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-center flex items-center justify-center gap-2 transition shadow-lg">
+                                <i class="fa-solid fa-phone"></i>
+                                <span>সরাসরি কল করুন: 01712588413</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Complaint Form -->
+                    <div class="lg:col-span-7 p-7 sm:p-8">
+                        <h3 class="text-xl font-bold text-slate-900 mb-1">আপনার সমস্যার তথ্য দিন</h3>
+                        <p class="text-xs sm:text-sm text-slate-500 mb-5">সঠিক তথ্য দিয়ে সাবমিট করলে সরাসরি হোয়াটসঅ্যাপে কমপ্লেইন চলে যাবে</p>
+
+                        <form id="complainForm" class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-sm font-semibold text-slate-700 mb-1">গ্রাহকের নাম <span class="text-rose-500">*</span></label>
+                                    <input type="text" id="custName" required placeholder="আপনার নাম লিখুন" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 outline-none text-sm">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-semibold text-slate-700 mb-1">ইউজার আইডি বা মোবাইল নাম্বার <span class="text-rose-500">*</span></label>
+                                    <input type="text" id="custPhone" required placeholder="যেমন: 017XXXXXXXX বা User ID" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 outline-none text-sm">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-sm font-semibold text-slate-700 mb-1">শাখা <span class="text-rose-500">*</span></label>
+                                    <select id="custBranch" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 outline-none text-sm bg-white">
+                                        <option value="মূলগ্রাম বাজার, কসবা, ব্রাহ্মণবাড়িয়া">মূলগ্রাম বাজার, কসবা, ব্রাহ্মণবাড়িয়া</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-semibold text-slate-700 mb-1">সমস্যার ধরন <span class="text-rose-500">*</span></label>
+                                    <select id="issueType" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 outline-none text-sm bg-white">
+                                        <option value="অনুতে লাল বাতি (LOS) জ্বলছে / ফাইবার কাটা">অনুতে লাল বাতি (LOS) জ্বলছে / তার কাটা</option>
+                                        <option value="ইন্টারনেট একদম চলছে না (No Internet)">ইন্টারনেট একদম চলছে না (No Internet)</option>
+                                        <option value="নেট স্পিড খুব স্লো / বাফারিং হচ্ছে">নেট স্পিড খুব স্লো / বাফারিং হচ্ছে</option>
+                                        <option value="রাউটার বা অনু সেটআপ / পাসওয়ার্ড পরিবর্তন">রাউটার বা অনু সেটআপ / পাসওয়ার্ড পরিবর্তন</option>
+                                        <option value="নতুন ওয়াইফাই সংযোগ নিতে চাই">নতুন ওয়াইফাই সংযোগ নিতে চাই</option>
+                                        <option value="অন্যান্য সমস্যা">অন্যান্য সমস্যা</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-semibold text-slate-700 mb-1">গ্রাম / এলাকা / বাসার ঠিকানা <span class="text-rose-500">*</span></label>
+                                <input type="text" id="custAddress" required placeholder="যেমন: মূলগ্রাম উত্তর পাড়া / মূলগ্রাম বাজার, কসবা" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 outline-none text-sm">
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-semibold text-slate-700 mb-1">বিস্তারিত বিবরণ (ঐচ্ছিক)</label>
+                                <textarea id="custDetails" rows="2" placeholder="সমস্যাটি কখন থেকে হচ্ছে বা বিস্তারিত কিছু লিখতে চাইলে লিখুন..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 outline-none text-sm"></textarea>
+                            </div>
+
+                            <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                                <button type="submit" class="flex-1 py-3 px-5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm sm:text-base transition flex items-center justify-center gap-2 shadow-lg shadow-emerald-600/20">
+                                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                                    <span>কমপ্লেইন পাঠান (01712588413)</span>
+                                </button>
+                                <button type="button" onclick="copyComplaintText()" class="py-3 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-sm transition flex items-center justify-center gap-2 border border-slate-300">
+                                    <i class="fa-regular fa-copy"></i>
+                                    <span>কপি করুন</span>
+                                </button>
+                            </div>
+                        </form>
+
+                        <!-- Feedback Toast -->
+                        <div id="complainStatus" class="hidden mt-4 p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check text-emerald-600"></i>
+                            <span id="complainStatusText">আপনার কমপ্লেইন তৈরি হয়েছে! হোয়াটসঅ্যাপে পাঠানো হচ্ছে...</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-300 pt-12 pb-24 sm:pb-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-slate-800">
+                <div>
+                    <div class="flex items-center gap-2.5 text-white mb-3">
+                        <div class="w-9 h-9 rounded-lg bg-blue-600 flex items-center justify-center">
+                            <i class="fa-solid fa-wifi"></i>
+                        </div>
+                        <span class="text-xl font-bold"><span class="text-cyan-400">Home Wi-Fi</span> ব্রডব্যান্ড নেটওয়ার্ক</span>
+                    </div>
+                    <p class="text-amber-400 font-semibold text-sm mb-2">প্রোপ্রাইটর: হাসান খান</p>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        বিশ্বস্ত ব্রডব্যান্ড ইন্টারনেট সেবা এবং সকল প্রকার রাউটার, অনু (ONU), মিনি UPS, ফাইবার অপটিক ক্যাবল ও টিজে বক্সের নির্ভরযোগ্য প্রতিষ্ঠান।
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold text-base mb-3">আমাদের ঠিকানা</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-location-dot text-cyan-400 mt-1"></i>
+                            <span><strong class="text-slate-200">অফিস ও শাখা:</strong> মূলগ্রাম বাজার, কসবা, ব্রাহ্মণবাড়িয়া।</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-map-pin text-emerald-400 mt-1"></i>
+                            <span><strong class="text-slate-200">নতুন সংযোগ এরিয়া:</strong> মূলগ্রাম, ডাবিরগর, বাউরখন্ড ও আশপাশের এলাকা।</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-clock text-amber-400 mt-1"></i>
+                            <span>সকাল ৯টা থেকে রাত ১০টা পর্যন্ত সরাসরি সার্ভিস ও মালামাল পাওয়া যায়।</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold text-base mb-3">যোগাযোগ ও অর্ডার</h4>
+                    <div class="space-y-2 text-sm">
+                        <p class="flex items-center gap-2">
+                            <i class="fa-solid fa-phone text-emerald-400"></i>
+                            <a href="tel:01712588413" class="text-white font-bold text-base hover:text-cyan-400">01712588413</a>
+                        </p>
+                        <p class="flex items-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-emerald-400"></i>
+                            <a href="https://wa.me/8801712588413" target="_blank" class="text-slate-300 hover:text-emerald-400">WhatsApp: +880 1712-588413</a>
+                        </p>
+                        <p class="text-xs text-slate-500 pt-2">
+                            * বাজার দর অনুযায়ী অফিসিয়াল দাম সামান্য পরিবর্তন হতে পারে। অর্ডারের পূর্বে কল বা মেসেজ করে নিশ্চিত হয়ে নিন।
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="pt-6 text-center text-xs text-slate-500">
+                &copy; ২০২৬ Home Wi-Fi ব্রডব্যান্ড নেটওয়ার্ক (প্রোপ্রাইটর: হাসান খান) — সর্বস্বত্ব সংরক্ষিত।
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Quick Call & WhatsApp Bar for Mobile -->
+    <div class="fixed bottom-4 right-4 z-40 flex flex-col gap-2.5">
+        <a href="https://wa.me/8801712588413?text=আসসালামু%20আলাইকুম%20হাসান%20ভাই,%20আমি%20Home%20Wi-Fi%20ব্রডব্যান্ড%20নেটওয়ার্ক%20ওয়েবসাইট%20থেকে%20যোগাযোগ%20করছি।" target="_blank" title="WhatsApp করুন" class="whatsapp-pulse w-13 h-13 p-3.5 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-xl flex items-center justify-center transition transform hover:scale-105">
+            <i class="fa-brands fa-whatsapp text-2xl"></i>
+        </a>
+        <a href="tel:01712588413" title="সরাসরি কল করুন" class="w-13 h-13 p-3.5 rounded-full bg-blue-600 hover:bg-blue-700 text-white shadow-xl flex items-center justify-center transition transform hover:scale-105">
+            <i class="fa-solid fa-phone text-xl"></i>
+        </a>
+    </div>
+
+    <!-- PIC SHOW (Image Lightbox & Product Details Modal) -->
+    <div id="picShowModal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl border border-slate-200 animate-[fadeIn_0.2s_ease-out]">
+            <!-- Modal Header -->
+            <div class="px-6 py-4 bg-slate-900 text-white flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                    <span class="px-2.5 py-0.5 rounded-md bg-cyan-500/20 text-cyan-300 text-xs font-bold" id="modalBrandBadge">BRAND</span>
+                    <h3 class="font-bold text-base sm:text-lg truncate" id="modalTitle">Product Model</h3>
+                </div>
+                <button onclick="closePicModal()" class="w-8 h-8 rounded-full bg-white/10 hover:bg-rose-500 text-white flex items-center justify-center transition">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Modal Body -->
+            <div class="p-6">
+                <!-- Large High-Res Product Visual Stage -->
+                <div class="w-full h-64 sm:h-72 rounded-2xl bg-gradient-to-br from-slate-100 via-blue-50/50 to-slate-100 border border-slate-200 flex items-center justify-center p-6 relative overflow-hidden" id="modalVisualContainer">
+                    <!-- SVG injected here -->
+                </div>
+
+                <!-- Product Info -->
+                <div class="mt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div>
+                        <span class="text-xs font-semibold text-blue-600 uppercase tracking-wider" id="modalCategoryLabel">Category</span>
+                        <h4 class="text-xl sm:text-2xl font-bold text-slate-900 mt-0.5" id="modalFullName">Full Model Name</h4>
+                        <p class="text-sm text-slate-600 mt-1" id="modalSpecs">Specs details</p>
+                    </div>
+                    <div class="sm:text-right shrink-0 bg-blue-50 px-4 py-2.5 rounded-2xl border border-blue-100">
+                        <span class="text-xs text-slate-500 block">অফিসিয়াল দাম</span>
+                        <span class="text-2xl font-extrabold text-blue-700" id="modalPrice">৳ 0</span>
+                    </div>
+                </div>
+
+                <!-- Shop Info & Order CTA -->
+                <div class="mt-5 pt-4 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3">
+                    <div class="text-xs text-slate-500">
+                        <p class="font-semibold text-slate-700">Home Wi-Fi ব্রডব্যান্ড নেটওয়ার্ক (হাসান খান)</p>
+                        <p>ঠিকানা: মূলগ্রাম বাজার, কসবা, ব্রাহ্মণবাড়িয়া</p>
+                    </div>
+                    <div class="flex items-center gap-2 w-full sm:w-auto">
+                        <a id="modalCallBtn" href="tel:01712588413" class="flex-1 sm:flex-initial px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm text-center transition">
+                            <i class="fa-solid fa-phone mr-1"></i>কল করুন
+                        </a>
+                        <a id="modalWhatsappBtn" href="#" target="_blank" class="flex-1 sm:flex-initial px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm text-center transition flex items-center justify-center gap-1.5">
+                            <i class="fa-brands fa-whatsapp text-base"></i>অর্ডার করুন
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ============================================================================
+        // 5. NEW WI-FI CONNECTION VILLAGE, SPEED (Mbps) & BUDGET SELECTION LOGIC
+        // ============================================================================
+        function selectVillage(villageValue, clickedCard) {
+            const selectEl = document.getElementById('newCustVillage');
+            selectEl.value = villageValue;
+
+            document.querySelectorAll('.village-card').forEach(card => {
+                card.classList.remove('bg-cyan-500/20', 'border-cyan-400');
+                card.classList.add('bg-white/10', 'border-white/20');
+            });
+
+            if (clickedCard) {
+                clickedCard.classList.remove('bg-white/10', 'border-white/20');
+                clickedCard.classList.add('bg-cyan-500/20', 'border-cyan-400');
+            }
+        }
+
+        function syncVillageCardFromSelect(villageValue) {
+            const cards = document.querySelectorAll('.village-card');
+            let matched = false;
+            cards.forEach(card => {
+                if (card.getAttribute('onclick').includes(`'${villageValue}'`)) {
+                    selectVillage(villageValue, card);
+                    matched = true;
+                }
+            });
+            if (!matched) {
+                cards.forEach(card => {
+                    card.classList.remove('bg-cyan-500/20', 'border-cyan-400');
+                    card.classList.add('bg-white/10', 'border-white/20');
+                });
+            }
+        }
+
+        function selectSpeed(speedValue, clickedCard) {
+            const selectEl = document.getElementById('newCustSpeed');
+            selectEl.value = speedValue;
+
+            document.querySelectorAll('.speed-card').forEach(card => {
+                card.classList.remove('border-emerald-600', 'bg-emerald-50/70', 'ring-2', 'ring-emerald-600/20', 'shadow-md');
+                card.classList.add('border-slate-200', 'bg-white');
+            });
+
+            if (clickedCard) {
+                clickedCard.classList.remove('border-slate-200', 'bg-white');
+                clickedCard.classList.add('border-emerald-600', 'bg-emerald-50/70', 'ring-2', 'ring-emerald-600/20', 'shadow-md');
+            }
+        }
+
+        function syncSpeedCardFromSelect(speedValue) {
+            const cards = document.querySelectorAll('.speed-card');
+            cards.forEach(card => {
+                if (card.getAttribute('onclick').includes(`'${speedValue}'`)) {
+                    selectSpeed(speedValue, card);
+                }
+            });
+        }
+
+        function selectBudget(budgetValue, clickedCard) {
+            const selectEl = document.getElementById('newCustBudget');
+            selectEl.value = budgetValue;
+
+            document.querySelectorAll('.budget-card').forEach(card => {
+                card.classList.remove('border-blue-600', 'bg-blue-50/70', 'ring-2', 'ring-blue-600/20', 'shadow-md');
+                card.classList.add('border-slate-200', 'bg-white');
+            });
+
+            if (clickedCard) {
+                clickedCard.classList.remove('border-slate-200', 'bg-white');
+                clickedCard.classList.add('border-blue-600', 'bg-blue-50/70', 'ring-2', 'ring-blue-600/20', 'shadow-md');
+            }
+        }
+
+        function syncBudgetCardFromSelect(budgetValue) {
+            const cards = document.querySelectorAll('.budget-card');
+            cards.forEach(card => {
+                if (card.getAttribute('onclick').includes(budgetValue)) {
+                    selectBudget(budgetValue, card);
+                }
+            });
+        }
+
+        document.getElementById('newConnectionForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('newCustName').value.trim();
+            const phone = document.getElementById('newCustPhone').value.trim();
+            const speed = document.getElementById('newCustSpeed').value;
+            const budget = document.getElementById('newCustBudget').value;
+            const village = document.getElementById('newCustVillage').value;
+            const address = document.getElementById('newCustAddress').value.trim();
+            const note = document.getElementById('newCustNote').value.trim();
+
+            const message = `🌐 *Home Wi-Fi ব্রডব্যান্ড নেটওয়ার্ক - নতুন সংযোগের আবেদন*\n` +
+                            `──────────────────────\n` +
+                            `👤 *গ্রাহকের নাম:* ${name}\n` +
+                            `📱 *মোবাইল নাম্বার:* ${phone}\n` +
+                            `🏘️ *গ্রাম:* ${village}\n` +
+                            `📍 *বাড়ির ঠিকানা:* ${address}\n` +
+                            `⚡ *প্যাকেজ স্পিড:* ${speed}\n` +
+                            `💰 *সংযোগ বাজেট:* ${budget}\n` +
+                            `🏢 *শাখা:* মূলগ্রাম বাজার, কসবা, ব্রাহ্মণবাড়িয়া\n` +
+                            (note ? `📝 *অতিরিক্ত তথ্য:* ${note}\n` : '') +
+                            `──────────────────────\n` +
+                            `প্রোপ্রাইটর: হাসান খান (01712588413)`;
+
+            const whatsappUrl = `https://wa.me/8801712588413?text=${encodeURIComponent(message)}`;
+            document.getElementById('newConnStatus').classList.remove('hidden');
+            window.open(whatsappUrl, '_blank');
+        });
+
+        // ============================================================================
+        // 6. CUSTOMER WI-FI COMPLAIN FORM LOGIC (Connected to 01712588413)
+        // ============================================================================
+        function buildComplaintMessage() {
+            const name = document.getElementById('custName').value.trim();
+            const phone = document.getElementById('custPhone').value.trim();
+            const branch = document.getElementById('custBranch').value;
+            const issue = document.getElementById('issueType').value;
+            const address = document.getElementById('custAddress').value.trim();
+            const details = document.getElementById('custDetails').value.trim();
+
+            return `📡 *Home Wi-Fi ব্রডব্যান্ড নেটওয়ার্ক - কাস্টমার কমপ্লেইন*\n` +
+                   `──────────────────────\n` +
+                   `👤 *গ্রাহকের নাম:* ${name || 'উল্লেখ করা হয়নি'}\n` +
+                   `📱 *আইডি / মোবাইল:* ${phone || 'উল্লেখ করা হয়নি'}\n` +
+                   `🏢 *শাখা:* ${branch}\n` +
+                   `⚠️ *সমস্যার ধরন:* ${issue}\n` +
+                   `📍 *ঠিকানা/এলাকা:* ${address || 'উল্লেখ করা হয়নি'}\n` +
+                   (details ? `📝 *বিস্তারিত:* ${details}\n` : '') +
+                   `──────────────────────\n` +
+                   `প্রোপ্রাইটর: হাসান খান (01712588413)`;
+        }
+
+        document.getElementById('complainForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const message = buildComplaintMessage();
+            const whatsappUrl = `https://wa.me/8801712588413?text=${encodeURIComponent(message)}`;
+            
+            const statusBox = document.getElementById('complainStatus');
+            const statusText = document.getElementById('complainStatusText');
+            statusText.textContent = 'আপনার কমপ্লেইন তৈরি হয়েছে! সরাসরি 01712588413 নাম্বারে হোয়াটসঅ্যাপ ওপেন হচ্ছে...';
+            statusBox.classList.remove('hidden');
+
+            window.open(whatsappUrl, '_blank');
+        });
+
+        function copyComplaintText() {
+            const message = buildComplaintMessage();
+            const tempInput = document.createElement('textarea');
+            tempInput.value = message;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const statusBox = document.getElementById('complainStatus');
+            const statusText = document.getElementById('complainStatusText');
+            statusText.textContent = 'কমপ্লেইন মেসেজটি কপি হয়েছে! এখন 01712588413 নাম্বারে SMS বা WhatsApp-এ পেস্ট করে পাঠাতে পারেন।';
+            statusBox.classList.remove('hidden');
+        }
+
+        // Initial Render
+        renderProducts();
+    </script>
+</body>
+</html>
